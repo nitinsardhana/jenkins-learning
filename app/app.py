@@ -1,4 +1,7 @@
-@"
+@'
 def hello():
     return "Hello from Jenkins!"
-"@ | Set-Content app\app.py
+
+if __name__ == "__main__":
+    print(hello())
+'@ | Set-Content .\app\app.py
