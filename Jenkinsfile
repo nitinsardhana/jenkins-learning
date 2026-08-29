@@ -2,25 +2,24 @@ pipeline {
     agent any
 
     stages {
-
-        stage('Checkout') {
+        stage("Checkout") {
             steps {
-                echo 'Checking out the source code'
+                echo "Checking out the source code"
                 checkout scm
             }
         }
 
-        stage('Build') {
+        stage("Build") {
             steps {
-                echo 'Building the application'
-                sh 'python3 -m py_compile app/app.py'
+                echo "Building the application"
+                sh "python3 -m py_compile app/app.py"
             }
         }
 
-        stage('Test') {
+        stage("Test") {
             steps {
-                echo 'Testing the application'
-                sh 'python3 -m unittest discover -s tests'
+                echo "Testing the application"
+                sh "python3 -m unittest discover -s tests -p test_*.py"
             }
         }
     }
