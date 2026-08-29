@@ -16,3 +16,13 @@ Branching strategy:
 
 "@ | Set-Content README.md
 
+
+
+\## DR Environment
+
+
+
+This branch is used for DR pipeline and deployment practice. hi
+
+
+
